@@ -20,7 +20,7 @@ app = FastAPI(title="Microservicio de Productos")
 # CORS: acepta localhost en cualquier puerto (desarrollo Flutter Web, Vite, etc.)
 app.add_middleware(
     CORSMiddleware,
-    allow_origin_regex=r"^https?://(localhost|127\.0\.0\.1)(:\d+)?$",
+    allow_origin_regex=r"^https?://(localhost|127\.0\.0\.1)(:\d+)?$|^https://.*\.vercel\.app$",
     allow_credentials=True,
     allow_methods=["*"],
     allow_headers=["*"],
